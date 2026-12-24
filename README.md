@@ -1,22 +1,12 @@
-# Coursera: HTML, CSS and JavaScript for Web Developers
+# HTML, CSS and JavaScript for Web Developers
 
-This is the repository for the course from Coursera, titled 'HTML, CSS and JavaScript for Web Developers'.
-It consists of all the excercises and the assignments for the course.
+Exercises and assignments from the Coursera course of the same name, taught by Yaakov Chaikin at Johns Hopkins University.
 
-This course is taught by **Yaakov Chaikin** and offered by **John Hopkins University**.
+| Assignment | Live page |
+|---|---|
+| Module 2 | [Assignment 1](https://anjalikaushik20.github.io/Coursera-test/Assignment_One/index.html) |
+| Module 3 | [Assignment 2](https://anjalikaushik20.github.io/Coursera-test/Assignment_Two/index.html) |
+| Module 4 | [Assignment 3](https://anjalikaushik20.github.io/Coursera-test/Assignment_Three/index.html) |
+| Module 5 | [Assignment 4](https://anjalikaushik20.github.io/Coursera-test/Assignment_Four/index.html) |
 
-It is a good course for beginners. 
-
-## Assignment website links:
-
-#### Module-2 Assignment:
-[Assignment-1](https://anjalikaushik20.github.io/Coursera-test/Assignment_One/index.html)
-
-#### Module-3 Assignment:
-[Assignment-2](https://anjalikaushik20.github.io/Coursera-test/Assignment_Two/index.html)
-
-#### Module-4 Assignment:
-[Assignment-3](https://anjalikaushik20.github.io/Coursera-test/Assignment_Three/index.html)
-
-#### Module-5 Assignment:
-[Assignment-4](https://anjalikaushik20.github.io/Coursera-test/Assignment_Four/index.html)
+The other folders hold practice code from the lectures, including the restaurant site, DOM and AJAX examples.
